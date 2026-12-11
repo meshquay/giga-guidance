@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIGA Workspace 视频导览与操作教程</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#111416);--ink:light-dark(#1c2126,#e9ecee);--mute:light-dark(#5d6770,#9aa5ae);--line:light-dark(#d6dadd,#2c3338);--cobalt:light-dark(#014bf8,#6f9bff);--panel:light-dark(#f1f2ef,#191d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans SC","PingFang SC",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.eyebrow{display:inline-block;font:700 13px/1.2 "IBM Plex Mono","Noto Sans SC",sans-serif;letter-spacing:.04em;color:var(--cobalt);margin:0 0 10px}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.1;font-weight:900;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.15;font-weight:900;margin:0}
+h3{font-size:19px;line-height:1.25;margin:0;font-weight:700}
+p{margin:0;max-width:52ch;color:var(--mute)}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500}
+.lead{display:grid;grid-template-columns:minmax(0,4.5fr) minmax(0,7.5fr);gap:clamp(20px,3vw,44px);align-items:center}
+.lead .film{border:1px solid var(--ink);background:#f3f1ea}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#f3f1ea}
+.film figcaption{border-top:1px solid var(--ink);display:flex;justify-content:space-between;gap:12px;padding:8px 12px;font-size:13px;background:var(--bg)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:22px}
+.tutorials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.tutorials figure{margin:0;border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column}
+.tutorials figcaption{padding:14px 16px 16px;border-top:1px solid var(--line);flex:1}
+.tutorials figcaption p{font-size:14px;margin-top:6px;max-width:none}
+.tutorials figure.admin-card{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;background:var(--panel)}
+.tutorials figure.admin-card figcaption{border-top:0;border-left:1px solid var(--line);padding:20px 24px;display:flex;flex-direction:column;justify-content:center}
+.role-note{display:inline-block;font-size:12px;font-weight:700;color:var(--cobalt);margin-bottom:4px}
+.tag{display:inline-block;font:500 12px/1.2 "IBM Plex Mono",ui-monospace,monospace;padding:2px 7px;border:1px solid var(--line);color:var(--mute);margin-left:8px;vertical-align:2px}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.rules div{background:var(--bg);padding:14px 16px}
+.rules b{display:block;font-size:15px;margin-bottom:3px}
+.rules span{font-size:13px;color:var(--mute)}
+footer.band{padding-top:0;padding-bottom:clamp(32px,4vw,52px)}
+@media(max-width:900px){
+  .lead{grid-template-columns:minmax(0,1fr)}
+  .rules{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+  .tutorials{grid-template-columns:minmax(0,1fr)}
+  .tutorials figure.admin-card{grid-template-columns:minmax(0,1fr)}
+  .tutorials figure.admin-card figcaption{border-left:0;border-top:1px solid var(--line);padding:14px 16px 16px}
+}
+@media(max-width:600px){
+  .rules{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<section class="band"><div class="wrap lead">
+  <div>
+    <p class="eyebrow">GIGA WORKSPACE</p>
+    <h1>视频导览与操作教程</h1>
+    <p>文件留在网盘不搬家，系统记清版本、审批与收发记录：上传源文件 → 出冻结文件 → 审核发布 → 派发给 PD → 下一轮。</p>
+  </div>
+  <figure class="film" style="margin:0">
+    <video src="video/intro-mg.mp4" poster="img/intro-mg-poster.jpg" controls playsinline preload="metadata">
+      <track kind="subtitles" src="video/intro-mg.vtt" srclang="zh" label="中文">
+    </video>
+    <figcaption><span>00 GIGA Workspace 介绍片</span><span class="mono">2:39 · 1080p50</span></figcaption>
+  </figure>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>操作教程</h2><p>按岗位与流程查阅</p></div>
+  <div class="tutorials">
+    <figure>
+      <video src="video/tutorial-intake.mp4" poster="img/tutorial-intake-poster.jpg" controls playsinline preload="none">
+        <track kind="subtitles" src="video/tutorial-intake.vtt" srclang="zh" label="中文">
+      </video>
+      <figcaption>
+        <span class="role-note">PD</span>
+        <h3>01 上传源文件<span class="tag">1:14</span></h3>
+        <p>上传供应商源文件、自动领 GB 编号并发起翻译工单。</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <video src="video/tutorial-freeze.mp4" poster="img/tutorial-freeze-poster.jpg" controls playsinline preload="none">
+        <track kind="subtitles" src="video/tutorial-freeze.vtt" srclang="zh" label="中文">
+      </video>
+      <figcaption>
+        <span class="role-note">文档工程师 · 文控</span>
+        <h3>02 出冻结文件<span class="tag">1:24</span></h3>
+        <p>接单交回英文冻结文件，经文控审核后发布锁定 A 版。</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <video src="video/tutorial-us.mp4" poster="img/tutorial-us-poster.jpg" controls playsinline preload="none">
+        <track kind="subtitles" src="video/tutorial-us.vtt" srclang="zh" label="中文">
+      </video>
+      <figcaption>
+        <span class="role-note">文档工程师 · PD</span>
+        <h3>03 派发给 PD<span class="tag">0:55</span></h3>
+        <p>新建传递单派发正式版，PD 确认查收并外发共享盘链接。</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <video src="video/tutorial-nextround.mp4" poster="img/tutorial-nextround-poster.jpg" controls playsinline preload="none">
+        <track kind="subtitles" src="video/tutorial-nextround.vtt" srclang="zh" label="中文">
+      </video>
+      <figcaption>
+        <span class="role-note">PD · 文档工程师 · 文控</span>
+        <h3>04 下一轮<span class="tag">1:19</span></h3>
+        <p>上传新版源文件并发起修改，发布 B 版后旧版自动作废。</p>
+      </figcaption>
+    </figure>
+    <figure class="admin-card">
+      <video src="video/tutorial-admin.mp4" poster="img/tutorial-admin-poster.jpg" controls playsinline preload="none">
+        <track kind="subtitles" src="video/tutorial-admin.vtt" srclang="zh" label="中文">
+      </video>
+      <figcaption>
+        <span class="role-note">系统管理员 · 项目负责人</span>
+        <h3>05 项目设置<span class="tag">0:56</span></h3>
+        <p>配置项目职责、成员分工与 GB 文档对象代码。</p>
+      </figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div class="rules">
+    <div><b>源文件一传就有号</b><span>按模块与类型自动领 GB 编号。</span></div>
+    <div><b>冻结件与源文件同号</b><span>中英双份成套关联在同一编号下。</span></div>
+    <div><b>发布了才算正式版</b><span>审核发布后锁定版次并生成正式链接。</span></div>
+    <div><b>派发给谁都有记录</b><span>传递单锁定副本，收发确认全程留痕。</span></div>
+  </div>
+</div></footer>
+
+</body>
+</html>
